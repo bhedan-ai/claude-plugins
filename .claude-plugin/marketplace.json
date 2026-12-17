@@ -1,0 +1,14 @@
+{
+  "name": "bhedan",
+  "description": "Bhedan Smriti plugins for Claude",
+  "owner": {
+    "name": "Bhedan"
+  },
+  "plugins": [
+    {
+      "name": "bhedan-smriti",
+      "source": "./plugins/bhedan-smriti",
+      "description": "Security answers from Bhedan Smriti while you code: connect with Sign in with Bhedan, plus the bhedan-smriti-secure-code skill."
+    }
+  ]
+}

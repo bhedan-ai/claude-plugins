@@ -1,0 +1,14 @@
+{
+  "name": "bhedan-smriti",
+  "version": "2.3.0",
+  "description": "Bhedan Smriti for AI coding assistants: one MCP server plus the bhedan-smriti-secure-code skill, which makes the assistant ask Smriti before writing security-sensitive code and turn the answer into code and tests.",
+  "author": {
+    "name": "Bhedan"
+  },
+  "keywords": [
+    "security",
+    "mcp",
+    "smriti",
+    "bhedan"
+  ]
+}

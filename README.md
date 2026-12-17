@@ -9,7 +9,7 @@ Smriti while you code, plus the `bhedan-smriti-secure-code` skill.
 Open **Customize > Plugins > Add > Add marketplace** and enter:
 
 ```
-OWNER/claude-plugins
+bhedan-ai/claude-plugins
 ```
 
 Then add **Bhedan Smriti** from the marketplace. When prompted, connect it with **Sign in with
@@ -20,14 +20,14 @@ Bhedan**. No API key is needed.
 In a session:
 
 ```
-/plugin marketplace add OWNER/claude-plugins
+/plugin marketplace add bhedan-ai/claude-plugins
 /plugin install bhedan-smriti@bhedan
 ```
 
 Or from your shell:
 
 ```
-claude plugin marketplace add OWNER/claude-plugins
+claude plugin marketplace add bhedan-ai/claude-plugins
 claude plugin install bhedan-smriti@bhedan
 ```
 

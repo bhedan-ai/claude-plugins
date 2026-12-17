@@ -2,7 +2,8 @@
   "name": "bhedan",
   "description": "Bhedan Smriti plugins for Claude",
   "owner": {
-    "name": "Bhedan"
+    "name": "Bhedan",
+    "url": "https://github.com/bhedan-ai/claude-plugins"
   },
   "plugins": [
     {

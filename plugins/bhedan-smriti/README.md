@@ -12,7 +12,13 @@ Listing the tool is free. Each answer is paid per question from your Bhedan cred
 
 ## Privacy
 
-To produce an answer, the short question Claude sends about your code goes to Bhedan. The skill tells Claude never to send secrets or whole files. Read the privacy policy at https://bhedan.com/privacy-policy/ and the terms at https://bhedan.com/terms-and-conditions/.
+To produce an answer, the short question Claude sends about your code goes to Bhedan. The skill tells Claude never to send secrets or whole files.
+
+Privacy policy: https://bhedan.com/privacy-policy/
+
+## Terms
+
+Terms of service: https://bhedan.com/terms-and-conditions/
 
 ## Support
 

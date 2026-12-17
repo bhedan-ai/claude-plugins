@@ -1,7 +1,7 @@
 {
   "name": "bhedan-smriti",
   "displayName": "Bhedan",
-  "version": "2.4.2",
+  "version": "2.4.3",
   "license": "MIT",
   "privacyPolicyUrl": "https://bhedan.com/privacy-policy/",
   "description": "Bhedan Smriti for AI coding assistants: one MCP server plus the bhedan-smriti-secure-code skill, which makes the assistant ask Smriti before writing security-sensitive code and turn the answer into code and tests.",
@@ -13,5 +13,10 @@
     "mcp",
     "smriti",
     "bhedan"
-  ]
+  ],
+  "homepage": "https://bhedan.com/",
+  "repository": "https://github.com/bhedan-ai/claude-plugins",
+  "termsOfServiceUrl": "https://bhedan.com/terms-and-conditions/",
+  "supportUrl": "https://bhedan.com/contact-us/",
+  "documentationUrl": "https://github.com/bhedan-ai/claude-plugins/blob/main/plugins/bhedan-smriti/README.md"
 }
